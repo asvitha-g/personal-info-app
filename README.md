@@ -1,17 +1,86 @@
-# personal_info_app
+# Personal Info App
 
-A new Flutter project.
+## Project Overview
 
-## Getting Started
+Personal Info App is a multi-page personal portfolio application developed using Flutter and Dart. It provides a structured platform to present personal information, educational background, technical skills, projects, internship experience, and contact details.
 
-This project is a starting point for a Flutter application.
+The application features a clean user interface, consistent design, and simple navigation to provide a smooth user experience.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **Home:** Introduction and portfolio overview.
+- **About:** Personal profile, career objectives, and areas of interest.
+- **Education:** Academic qualifications and educational background.
+- **Skills:** Technical skills organized by category.
+- **Projects:** Project details and internship experience.
+- **Contact:** Professional contact information and profile links.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+
+- Flutter
+- Dart
+- Material UI
+- Android Studio
+
+## Application Screenshots
+
+The application interface includes six sections: Home, About, Education, Skills, Projects, and Contact.
+
+## Project Structure
+
+```text
+personal_info_app/
+├── assets/
+│   └── Asvitha.jpeg
+├── lib/
+│   ├── main.dart
+│   └── pages/
+│       ├── home_page.dart
+│       ├── about_page.dart
+│       ├── education_page.dart
+│       ├── skills_page.dart
+│       ├── projects_page.dart
+│       └── contact_page.dart
+├── screenshots/
+├── test/
+├── pubspec.yaml
+└── README.md
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Asvitha-g/personal-info-app.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd personal-info-app
+```
+
+3. Install the dependencies:
+
+```bash
+flutter pub get
+```
+
+4. Run the application:
+
+```bash
+flutter run
+```
+
+## Developer
+
+**Asvitha N**
+
+- GitHub: https://github.com/Asvitha-g
+- LinkedIn: https://linkedin.com/in/asvitha-g
+- LeetCode: https://leetcode.com/u/Asvitha19/
+
+## Project Status
+
+Completed
