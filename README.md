@@ -34,11 +34,12 @@ The application features a clean user interface, consistent design, and simple n
 ![Education Screen](screenshots/education.jpeg)
 
 ### Skills
-![Skills Screen](screenshots/skills.jpeg)
+![Skills Screen](screenshots/skill.jpeg)
+![Skills Screen](screenshots/skill1.jpeg)
 
 ### Projects
-![Projects Screen](screenshots/projects.jpeg)
-
+![Projects Screen](screenshots/project1.jpeg)
+![Projects Screen](screenshots/projectt.jpeg)
 ### Contact
 ![Contact Screen](screenshots/contact.jpeg)
 
