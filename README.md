@@ -24,7 +24,23 @@ The application features a clean user interface, consistent design, and simple n
 
 ## Application Screenshots
 
-The application interface includes six sections: Home, About, Education, Skills, Projects, and Contact.
+### Home
+![Home Screen](screenshots/home.jpeg)
+
+### About
+![About Screen](screenshots/about.jpeg)
+
+### Education
+![Education Screen](screenshots/education.jpeg)
+
+### Skills
+![Skills Screen](screenshots/skills.jpeg)
+
+### Projects
+![Projects Screen](screenshots/projects.jpeg)
+
+### Contact
+![Contact Screen](screenshots/contact.jpeg)
 
 ## Project Structure
 
